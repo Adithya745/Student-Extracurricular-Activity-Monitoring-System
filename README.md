@@ -1,4 +1,4 @@
-# 🚀 AstraLink: Client Setup Guide
+# 🚀 AstraLink — Student Extracurricular Activity Monitoring System
 
 Welcome to **AstraLink**, a premium Student Extracurricular Achievement Management System. Follow the steps below to get the application running on your laptop.
 
